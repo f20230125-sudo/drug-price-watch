@@ -1,15 +1,15 @@
 {
- "checked": "2026-11-26",
- "latestWeek": "2026-11-25",
+ "checked": "2026-12-04",
+ "latestWeek": "2026-12-02",
  "firstWeek": "2026-01-07",
- "rows": 1418978,
- "packs": 33208,
- "weeksInFile": 47,
+ "rows": 1449135,
+ "packs": 33335,
+ "weeksInFile": 48,
  "checks": [
   {
    "name": "Rows equal the portal's row count",
    "ok": true,
-   "value": "1,418,978 vs 1,418,978"
+   "value": "1,449,135 vs 1,449,135"
   },
   {
    "name": "Every NDC has 11 digits",
@@ -39,7 +39,7 @@
   {
    "name": "Newest snapshot is under 14 days old",
    "ok": true,
-   "value": "1 days (2026-11-25)"
+   "value": "2 days (2026-12-02)"
   }
  ],
  "latestUpdate": {
