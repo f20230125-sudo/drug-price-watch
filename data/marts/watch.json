@@ -1,15 +1,15 @@
 {
- "checked": "2026-12-11",
- "latestWeek": "2026-12-09",
+ "checked": "2026-12-17",
+ "latestWeek": "2026-12-16",
  "firstWeek": "2026-01-07",
- "rows": 1479271,
- "packs": 33399,
- "weeksInFile": 49,
+ "rows": 1509458,
+ "packs": 33451,
+ "weeksInFile": 50,
  "checks": [
   {
    "name": "Rows equal the portal's row count",
    "ok": true,
-   "value": "1,479,271 vs 1,479,271"
+   "value": "1,509,458 vs 1,509,458"
   },
   {
    "name": "Every NDC has 11 digits",
@@ -39,7 +39,7 @@
   {
    "name": "Newest snapshot is under 14 days old",
    "ok": true,
-   "value": "2 days (2026-12-09)"
+   "value": "1 days (2026-12-16)"
   }
  ],
  "latestUpdate": {
@@ -57,7 +57,7 @@
    "pattern": "^SITAGLIPTIN",
    "class": "G",
    "why": "NADAC has priced generic sitagliptin since 5 Aug 2026; a change in the number of packs priced is flagged",
-   "found": 54,
+   "found": 65,
    "packs": [
     "SITAGLIPTIN 100 MG TABLET",
     "SITAGLIPTIN 25 MG TABLET",
@@ -69,7 +69,7 @@
     "SITAGLIPTIN PHOSPHATE-METFORMIN 50 MG-500 MG TABLET"
    ],
    "moves": [],
-   "previous": 37,
+   "previous": 54,
    "flag": true
   },
   {
@@ -78,7 +78,7 @@
    "pattern": "^SITAGLIPTIN PHOSPHATE 100 MG TABLET$",
    "class": "G",
    "why": "A new generic's rate often sits flat while few invoices are reported; a move of 5% or more is flagged",
-   "found": 11,
+   "found": 14,
    "packs": [
     "SITAGLIPTIN PHOSPHATE 100 MG TABLET"
    ],
