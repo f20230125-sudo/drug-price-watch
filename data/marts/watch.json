@@ -1,15 +1,15 @@
 {
- "checked": "2026-12-17",
- "latestWeek": "2026-12-16",
+ "checked": "2026-12-24",
+ "latestWeek": "2026-12-23",
  "firstWeek": "2026-01-07",
- "rows": 1509458,
- "packs": 33451,
- "weeksInFile": 50,
+ "rows": 1539703,
+ "packs": 33526,
+ "weeksInFile": 51,
  "checks": [
   {
    "name": "Rows equal the portal's row count",
    "ok": true,
-   "value": "1,509,458 vs 1,509,458"
+   "value": "1,539,703 vs 1,539,703"
   },
   {
    "name": "Every NDC has 11 digits",
@@ -39,16 +39,16 @@
   {
    "name": "Newest snapshot is under 14 days old",
    "ok": true,
-   "value": "1 days (2026-12-16)"
+   "value": "1 days (2026-12-23)"
   }
  ],
  "latestUpdate": {
-  "date": "2026-11-18",
-  "changes": 28815,
-  "ups": 15052,
-  "downs": 13763,
-  "material": 20000,
-  "medianChange": 0.00061
+  "date": "2026-12-23",
+  "changes": 28768,
+  "ups": 12649,
+  "downs": 16119,
+  "material": 19599,
+  "medianChange": -0.0021
  },
  "watches": [
   {
@@ -69,8 +69,8 @@
     "SITAGLIPTIN PHOSPHATE-METFORMIN 50 MG-500 MG TABLET"
    ],
    "moves": [],
-   "previous": 54,
-   "flag": true
+   "previous": 65,
+   "flag": false
   },
   {
    "name": "Generic sitagliptin 100 mg rate",
@@ -82,8 +82,57 @@
    "packs": [
     "SITAGLIPTIN PHOSPHATE 100 MG TABLET"
    ],
-   "moves": [],
-   "flag": false
+   "moves": [
+    {
+     "pack": "SITAGLIPTIN PHOSPHATE 100 MG TABLET",
+     "from": 3.7672,
+     "to": 3.5594,
+     "pct": -0.0552
+    },
+    {
+     "pack": "SITAGLIPTIN PHOSPHATE 100 MG TABLET",
+     "from": 3.7672,
+     "to": 3.5594,
+     "pct": -0.0552
+    },
+    {
+     "pack": "SITAGLIPTIN PHOSPHATE 100 MG TABLET",
+     "from": 3.7672,
+     "to": 3.5594,
+     "pct": -0.0552
+    },
+    {
+     "pack": "SITAGLIPTIN PHOSPHATE 100 MG TABLET",
+     "from": 3.7672,
+     "to": 3.5594,
+     "pct": -0.0552
+    },
+    {
+     "pack": "SITAGLIPTIN PHOSPHATE 100 MG TABLET",
+     "from": 3.7672,
+     "to": 3.5594,
+     "pct": -0.0552
+    },
+    {
+     "pack": "SITAGLIPTIN PHOSPHATE 100 MG TABLET",
+     "from": 3.7672,
+     "to": 3.5594,
+     "pct": -0.0552
+    },
+    {
+     "pack": "SITAGLIPTIN PHOSPHATE 100 MG TABLET",
+     "from": 3.7672,
+     "to": 3.5594,
+     "pct": -0.0552
+    },
+    {
+     "pack": "SITAGLIPTIN PHOSPHATE 100 MG TABLET",
+     "from": 3.7672,
+     "to": 3.5594,
+     "pct": -0.0552
+    }
+   ],
+   "flag": true
   },
   {
    "name": "Januvia 100 mg rate",
@@ -100,7 +149,7 @@
   }
  ],
  "flags": [
-  "Generic sitagliptin packs"
+  "Generic sitagliptin 100 mg rate"
  ],
  "status": "ok"
 }
